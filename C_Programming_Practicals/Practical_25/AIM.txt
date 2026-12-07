@@ -1,0 +1,4 @@
+Practical 25
+
+Aim:
+Use array concept to find transpose of a Matrix.

@@ -1,0 +1,4 @@
+Practical 17
+
+Aim:
+Write the program to print the following pattern:

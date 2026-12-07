@@ -1,0 +1,4 @@
+Practical 7
+
+Aim:
+Implement a program to perform arithmetic, relational, logical, assignment, increment/decrement, and bitwise operations. Display results clearly.
