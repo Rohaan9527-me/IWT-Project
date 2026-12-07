@@ -1,4 +1,0 @@
-Practical 14
-
-Aim:
-Implement a program to generate the Fibonacci series.

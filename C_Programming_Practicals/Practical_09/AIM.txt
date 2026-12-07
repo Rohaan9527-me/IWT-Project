@@ -1,4 +1,0 @@
-Practical 9
-
-Aim:
-Write a program to evaluate each of the following equations.
